@@ -2,8 +2,13 @@
   <img src="./banner.jpeg" alt="QA Automation Tester Banner" width="100%" />
 </div>
 
-### Hi, I'm OscarAndres
-**QA Automation Tester** based in Berlin, focused on reliable end-to-end testing with **Playwright** and **TypeScript**.
+### Oscar Andres
+**QA Testing | Test Automation Specialist**  
+Berlin, Germany
+
+ISTQB® Certified QA Tester specializing in end-to-end test automation with **Playwright** and **TypeScript**. I design maintainable test frameworks using the Page Object Model, integrate automated suites into CI/CD pipelines with GitHub Actions, and focus on delivering reliable, defect-free releases.
+
+---
 
 ### Core Competencies
 * **Test Automation:** Playwright, TypeScript, JavaScript, Page Object Model (POM), Cross-Browser Testing

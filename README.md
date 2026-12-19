@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
+  <img src="" alt="QA Automation Tester Banner" width="100%" />
+</div>
 
-<!--
-**OscarAndres80/OscarAndres80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm [Your Name] 👋
+**QA Tester & Test Automation Engineer** based in Berlin, focused on reliable end-to-end testing with **Playwright** and **TypeScript**.
 
-Here are some ideas to get you started:
+- **Certification:** ISTQB® Certified Tester
+- **Automation:** Playwright, TypeScript, Page Object Model (POM)
+- **CI/CD & Tools:** Git, GitHub Actions, VS Code, Node.js
+- **Featured Project:** [git-Project](https://github.com/YOUR-USERNAME/git-Project) — Playwright + TypeScript login automation suite with POM and GitHub Actions CI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<div align="center">
+  <img src="https://img.shields.io/badge/ISTQB-Certified-0A66C2?style=for-the-badge" alt="ISTQB Certified" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+</div>
+
+
+
+

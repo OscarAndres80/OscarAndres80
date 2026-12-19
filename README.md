@@ -6,7 +6,7 @@
 **QA Testing | Test Automation Specialist**  
 Berlin, Germany
 
-ISTQB® Certified QA Tester specializing in end-to-end test automation with **Playwright** and **TypeScript**. I design maintainable test frameworks using the Page Object Model, integrate automated suites into CI/CD pipelines with GitHub Actions, and focus on delivering reliable, defect-free releases.
+ISTQB® Certified QA Engineer with 1.5 years of hands-on experience in Playwright and TypeScript. I have been involved in designing and implementing Page Object Model (POM) structures to help build scalable test suite skeletons, and I am eager to continuously learn and apply new testing practices.
 
 ---
 

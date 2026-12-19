@@ -3,7 +3,7 @@
 </div>
 
 ### Hi, I'm OscarAndres
-**QA Tester & Test Automation Engineer** based in Berlin, focused on reliable end-to-end testing with **Playwright** and **TypeScript**.
+**QA Automation Tester** based in Berlin, focused on reliable end-to-end testing with **Playwright** and **TypeScript**.
 
 ### Core Competencies
 * **Test Automation:** Playwright, TypeScript, JavaScript, Page Object Model (POM), Cross-Browser Testing

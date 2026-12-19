@@ -9,7 +9,7 @@
 ---
 
 <div align="center">
-  <img src="" alt="QA Automation Tester Banner" width="100%" />
+  <img src="./banner.png
   <img src="https://img.shields.io/badge/ISTQB-Certified-0A66C2?style=for-the-badge" alt="ISTQB Certified" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />

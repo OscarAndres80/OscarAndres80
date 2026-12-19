@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./banner.jpeg" alt="QA Automation Tester Banner" width="100%" />
+</div>
+
 ### Hi, I'm OscarAndres 👋
 **QA Tester & Test Automation Engineer** based in Berlin, focused on reliable end-to-end testing with **Playwright** and **TypeScript**.
 
@@ -9,7 +13,6 @@
 ---
 
 <div align="center">
-  <img src="./banner.jpeg" alt="QA Automation Tester Banner" />
   <img src="https://img.shields.io/badge/ISTQB-Certified-0A66C2?style=for-the-badge" alt="ISTQB Certified" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />

@@ -6,8 +6,6 @@
 **QA Testing | Test Automation Specialist**  
 Berlin, Germany
 
-ISTQB® Certified QA Engineer with 1.5 years of hands-on experience in Playwright and TypeScript. I have been involved in designing and implementing Page Object Model (POM) structures to help build scalable test suite skeletons, and I am eager to continuously learn and apply new testing practices.
-
 ---
 
 ### Core Competencies
